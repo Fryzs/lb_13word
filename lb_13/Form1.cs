@@ -11,6 +11,7 @@
         public Form1()
         {
             InitializeComponent();
+            UiTheme.Theme.Apply(this);
             openFileDialog1.Filter = "Документи Word (*.docx;*.doc)|*.docx;*.doc|Усі файли (*.*)|*.*";
         }
 
