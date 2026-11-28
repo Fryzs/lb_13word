@@ -82,7 +82,6 @@
             label1.Size = new Size(463, 32);
             label1.TabIndex = 3;
             label1.Text = "Витяг з навчальної картки студента";
-            label1.Click += label1_Click;
             // 
             // textBox1
             // 
@@ -110,7 +109,6 @@
             label2.Size = new Size(28, 15);
             label2.TabIndex = 6;
             label2.Text = "ПІП";
-            label2.Click += label2_Click;
             // 
             // label3
             // 
@@ -171,7 +169,6 @@
             Controls.Add(comboBox1);
             Name = "Form1";
             Text = "'";
-            Load += Form1_Load;
             ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
             ResumeLayout(false);
             PerformLayout();
